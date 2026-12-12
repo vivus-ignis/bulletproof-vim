@@ -29,6 +29,12 @@ curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.c
 
 - install vim plugins: start vim and type `:PlugInstall`
 
+## Create neccessary directories
+
+```bash
+mkdir -p ~/.vim/{undo,backups,swap}
+```
+
 ## Vimtools
 
 I like [ALE](https://github.com/dense-analysis/ale) for "code intelligence", but I don't like installing system packages for linters & fixers, especially on remote servers. Instead, I build portable linux binaries using docker and then just `scp` them to where I need them.
@@ -56,7 +62,7 @@ cp ./out/* ~/.vim/tools/
 
 Then adjust your `$PATH` by adding `~/.vim/tools` to it.
 
-### WHat about vimtools for python?
+### What about vimtools for python?
 
 Python linters/fixers/LSPs should be installed using a package & virtualenv manager like poetry, so do something like
 
